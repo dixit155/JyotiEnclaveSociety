@@ -20,12 +20,13 @@ xmlns="http://www.w3.org/TR/REC-html40">
 <link id="shLink" href="JES_files/sheet008.htm">
 <link id="shLink" href="JES_files/sheet009.htm">
 <link id="shLink" href="JES_files/sheet010.htm">
+<link id="shLink" href="JES_files/sheet011.htm">
 
 <link id="shLink">
 
 <script language="JavaScript">
 <!--
- var c_lTabs=10;
+ var c_lTabs=11;
 
  var c_rgszSh=new Array(c_lTabs);
  c_rgszSh[0] = "Summary";
@@ -34,10 +35,11 @@ xmlns="http://www.w3.org/TR/REC-html40">
  c_rgszSh[3] = "Expenses_Bill";
  c_rgszSh[4] = "Account_Statements";
  c_rgszSh[5] = "Electric_Bill";
- c_rgszSh[6] = "Meeting_Minutes";
- c_rgszSh[7] = "Maintenance Fund";
- c_rgszSh[8] = "Sewage Cleaning";
- c_rgszSh[9] = "Society_Documents";
+ c_rgszSh[6] = "Achivements";
+ c_rgszSh[7] = "Meeting_Minutes";
+ c_rgszSh[8] = "Maintenance Fund";
+ c_rgszSh[9] = "Sewage Cleaning";
+ c_rgszSh[10] = "Society_Documents";
 
 
 
@@ -67,7 +69,7 @@ function fnGetIEVer()
 function fnBuildFrameset()
 {
  var szHTML="<frameset rows=\"*,18\" border=0 width=0 frameborder=no framespacing=0>"+
-  "<frame src=\""+document.all.item("shLink")[1].href+"\" name=\"frSheet\" noresize>"+
+  "<frame src=\""+document.all.item("shLink")[0].href+"\" name=\"frSheet\" noresize>"+
   "<frameset cols=\"54,*\" border=0 width=0 frameborder=no framespacing=0>"+
   "<frame src=\"\" name=\"frScroll\" marginwidth=0 marginheight=0 scrolling=no>"+
   "<frame src=\"\" name=\"frTabs\" marginwidth=0 marginheight=0 scrolling=no>"+
@@ -339,20 +341,24 @@ function fnSetActiveSheet(iSh)
     <x:WorksheetSource HRef="JES_files/sheet006.htm"/>
    </x:ExcelWorksheet>
    <x:ExcelWorksheet>
-    <x:Name>Meeting_Minutes</x:Name>
+    <x:Name>Achivements</x:Name>
     <x:WorksheetSource HRef="JES_files/sheet007.htm"/>
    </x:ExcelWorksheet>
    <x:ExcelWorksheet>
-    <x:Name>Maintenance Fund</x:Name>
+    <x:Name>Meeting_Minutes</x:Name>
     <x:WorksheetSource HRef="JES_files/sheet008.htm"/>
    </x:ExcelWorksheet>
    <x:ExcelWorksheet>
-    <x:Name>Sewage Cleaning</x:Name>
+    <x:Name>Maintenance Fund</x:Name>
     <x:WorksheetSource HRef="JES_files/sheet009.htm"/>
    </x:ExcelWorksheet>
    <x:ExcelWorksheet>
-    <x:Name>Society_Documents</x:Name>
+    <x:Name>Sewage Cleaning</x:Name>
     <x:WorksheetSource HRef="JES_files/sheet010.htm"/>
+   </x:ExcelWorksheet>
+   <x:ExcelWorksheet>
+    <x:Name>Society_Documents</x:Name>
+    <x:WorksheetSource HRef="JES_files/sheet011.htm"/>
    </x:ExcelWorksheet>
   </x:ExcelWorksheets>
   <x:Stylesheet HRef="JES_files/stylesheet.css"/>
@@ -360,7 +366,6 @@ function fnSetActiveSheet(iSh)
   <x:WindowWidth>19420</x:WindowWidth>
   <x:WindowTopX>32767</x:WindowTopX>
   <x:WindowTopY>32767</x:WindowTopY>
-  <x:ActiveSheet>1</x:ActiveSheet>
   <x:ProtectStructure>False</x:ProtectStructure>
   <x:ProtectWindows>False</x:ProtectWindows>
  </x:ExcelWorkbook>
@@ -368,7 +373,7 @@ function fnSetActiveSheet(iSh)
 </head>
 
 <frameset rows="*,39" border=0 width=0 frameborder=no framespacing=0>
- <frame src="JES_files/sheet002.htm" name="frSheet">
+ <frame src="JES_files/sheet001.htm" name="frSheet">
  <frame src="JES_files/tabstrip.htm" name="frTabs" marginwidth=0 marginheight=0>
  <noframes>
   <body>
